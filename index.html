@@ -1,0 +1,52 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gerenciador de Tarefas</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 600px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+
+    .task {
+      display: flex;
+      justify-content: space-between;
+      padding: 10px;
+      border-bottom: 1px solid #ccc;
+    }
+
+    .completed {
+      text-decoration: line-through;
+      color: gray;
+    }
+
+    button {
+      cursor: pointer;
+      padding: 5px 10px;
+    }
+
+    input {
+      padding: 8px;
+      width: 70%;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Minhas Tarefas</h1>
+  <div>
+    <input type="text" id="taskTitle" placeholder="Nova tarefa...">
+    <button onclick="addTask()">Adicionar</button>
+  </div>
+  <div id="taskList" style="margin-top: 20px;"></div>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
